@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="studio_background">#FFF9F1</color>
+    <color name="studio_primary">#B87555</color>
+    <color name="studio_text">#40332D</color>
+</resources>

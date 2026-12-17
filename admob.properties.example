@@ -1,0 +1,14 @@
+# Copy this file to android/admob.properties. Do not commit that copy.
+# Production ids stay empty until you have real values from your own AdMob account.
+# Debug builds force official Google test banners on and release builds force ads off.
+enabled=false
+appId=
+bannerHome=
+bannerLearn=
+bannerPatterns=
+
+# Debug builds simulate EEA in Gradle. Release builds clear this.
+# Paste the hashed id Logcat prints. Do not invent one.
+debugGeography=EEA
+debugTestDevices=
+useOfficialTestAds=true

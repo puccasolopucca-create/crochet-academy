@@ -1,0 +1,1542 @@
+{
+  "categories": [
+    {
+      "id": "beginner",
+      "title": {
+        "en": "Beginner",
+        "fr": "Débutant"
+      },
+      "summary": {
+        "en": "First stitches and calm hands",
+        "fr": "Premières mailles et mains calmes"
+      },
+      "art": "hook",
+      "sortOrder": 0,
+      "image": "assets/images/categories/beginner.webp"
+    },
+    {
+      "id": "intermediate",
+      "title": {
+        "en": "Intermediate",
+        "fr": "Intermédiaire"
+      },
+      "summary": {
+        "en": "Shape, color, and rounds",
+        "fr": "Forme, couleur et tours"
+      },
+      "art": "chart",
+      "sortOrder": 1,
+      "image": "assets/images/categories/intermediate.webp"
+    },
+    {
+      "id": "advanced",
+      "title": {
+        "en": "Advanced",
+        "fr": "Avancé"
+      },
+      "summary": {
+        "en": "Texture, fit, and finish",
+        "fr": "Texture, ajustement et finition"
+      },
+      "art": "rows",
+      "sortOrder": 2,
+      "image": "assets/images/categories/advanced.webp"
+    },
+    {
+      "id": "amigurumi",
+      "title": {
+        "en": "Amigurumi",
+        "fr": "Amigurumi"
+      },
+      "summary": {
+        "en": "Small sculptural toys",
+        "fr": "Petits jouets sculptés"
+      },
+      "art": "fox",
+      "sortOrder": 3,
+      "image": "assets/images/categories/amigurumi.webp"
+    },
+    {
+      "id": "bags",
+      "title": {
+        "en": "Bags",
+        "fr": "Sacs"
+      },
+      "summary": {
+        "en": "Totes and pouches",
+        "fr": "Cabas et pochettes"
+      },
+      "art": "tote",
+      "sortOrder": 4,
+      "image": "assets/images/categories/bags.webp"
+    },
+    {
+      "id": "home",
+      "title": {
+        "en": "Home",
+        "fr": "Maison"
+      },
+      "summary": {
+        "en": "Pieces for the house",
+        "fr": "Pièces pour la maison"
+      },
+      "art": "blanket",
+      "sortOrder": 5,
+      "image": "assets/images/categories/home.webp"
+    }
+  ],
+  "stitches": [
+    {
+      "id": "stitch-chain",
+      "level": "beginner",
+      "title": {
+        "en": "Chain stitch",
+        "fr": "Maille en l'air"
+      },
+      "summary": {
+        "en": "The foundation that starts almost every piece.",
+        "fr": "La base qui commence presque chaque pièce."
+      },
+      "art": "chain",
+      "image": "assets/images/chain.png"
+    },
+    {
+      "id": "stitch-single",
+      "level": "beginner",
+      "title": {
+        "en": "Single crochet",
+        "fr": "Maille serrée"
+      },
+      "summary": {
+        "en": "A short, even stitch for dense fabric.",
+        "fr": "Une maille courte et régulière pour un tissu dense."
+      },
+      "art": "rows",
+      "image": "assets/images/rows.png"
+    },
+    {
+      "id": "stitch-double",
+      "level": "beginner",
+      "title": {
+        "en": "Double crochet",
+        "fr": "Bride"
+      },
+      "summary": {
+        "en": "A taller stitch that opens the fabric.",
+        "fr": "Une maille plus haute qui ouvre le tissu."
+      },
+      "art": "chart",
+      "image": "assets/images/chart.png"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "holding-the-hook",
+      "level": "beginner",
+      "title": {
+        "en": "Holding the Hook",
+        "fr": "Tenir le crochet"
+      },
+      "summary": {
+        "en": "Find a calm grip and an even yarn feed before you make a single stitch.",
+        "fr": "Trouvez une prise calme et un fil régulier avant la première maille."
+      },
+      "outcomes": [
+        {
+          "en": "A slip knot that sits quietly on the hook",
+          "fr": "Un nœud coulant posé calmement sur le crochet"
+        },
+        {
+          "en": "A pencil or knife grip you can keep for a whole row",
+          "fr": "Une prise crayon ou couteau tenable pendant tout un rang"
+        },
+        {
+          "en": "Yarn that feeds without jerking",
+          "fr": "Un fil qui se déroule sans à-coups"
+        }
+      ],
+      "steps": [
+        {
+          "en": "Make a slip knot and seat it on the hook, with the tail toward your palm.",
+          "fr": "Faites un nœud coulant et placez-le sur le crochet, la queue vers la paume."
+        },
+        {
+          "en": "Try the pencil grip, then the knife grip, and keep the one that leaves your wrist loose.",
+          "fr": "Essayez la prise crayon, puis la prise couteau, et gardez celle qui détend le poignet."
+        },
+        {
+          "en": "Weave the working yarn through the fingers of your other hand so it can be braked gently.",
+          "fr": "Passez le fil de travail entre les doigts de l’autre main pour le freiner doucement."
+        },
+        {
+          "en": "Crochet a short practice chain while the loop on the hook stays neither tight nor floppy.",
+          "fr": "Crochetez une courte chaînette en gardant la boucle du crochet ni serrée ni molle."
+        }
+      ],
+      "minutes": 15,
+      "art": "hook",
+      "addedAt": "2026-01-04T00:00:00.000Z",
+      "popular": false,
+      "image": "assets/images/lessons/holding-the-hook.webp",
+      "youtubeId": null
+    },
+    {
+      "id": "chain-stitch",
+      "level": "beginner",
+      "title": {
+        "en": "The Chain Stitch",
+        "fr": "La maille en l’air"
+      },
+      "summary": {
+        "en": "The chain is the foundation of almost every project. Learn to keep it even.",
+        "fr": "La chaînette est la base de presque tous les ouvrages. Apprenez à la rendre régulière."
+      },
+      "outcomes": [
+        {
+          "en": "Chains of a consistent size",
+          "fr": "Des mailles en l’air de taille régulière"
+        },
+        {
+          "en": "A foundation that does not twist",
+          "fr": "Une base qui ne vrille pas"
+        },
+        {
+          "en": "A count you can trust",
+          "fr": "Un comptage sur lequel vous pouvez compter"
+        }
+      ],
+      "steps": [
+        {
+          "en": "Chain 24 stitches, keeping each new loop the same size as the one on the hook.",
+          "fr": "Faites 24 mailles en l’air, chaque nouvelle boucle de la même taille que celle du crochet."
+        },
+        {
+          "en": "Lay the chain flat and recount it, not counting the loop still on the hook.",
+          "fr": "Posez la chaînette à plat et recomptez-la, sans compter la boucle encore sur le crochet."
+        },
+        {
+          "en": "If a stitch looks pinched, pull that loop gently until it matches its neighbors.",
+          "fr": "Si une maille est pincée, tirez doucement la boucle pour l’aligner sur ses voisines."
+        },
+        {
+          "en": "Practice one more chain of 30 stitches without looking down at every loop.",
+          "fr": "Entraînez-vous avec une autre chaînette de 30 mailles sans regarder chaque boucle."
+        }
+      ],
+      "minutes": 20,
+      "art": "chain",
+      "addedAt": "2026-01-08T00:00:00.000Z",
+      "popular": true,
+      "image": "assets/images/lessons/chain-stitch.webp",
+      "youtubeId": "81oLzs9hrlE"
+    },
+    {
+      "id": "single-crochet",
+      "level": "beginner",
+      "title": {
+        "en": "Single Crochet Rows",
+        "fr": "Rangs de mailles serrées"
+      },
+      "summary": {
+        "en": "Turn a chain into a flat fabric with the stitch you will use most often.",
+        "fr": "Transformez une chaînette en un tissu plat avec la maille que vous utiliserez le plus."
+      },
+      "outcomes": [
+        {
+          "en": "A single crochet worked into a real stitch",
+          "fr": "Une maille serrée faite dans une vraie maille"
+        },
+        {
+          "en": "Straight side edges",
+          "fr": "Des bords latéraux droits"
+        },
+        {
+          "en": "A swatch you can measure",
+          "fr": "Un échantillon que vous pouvez mesurer"
+        }
+      ],
+      "steps": [
+        {
+          "en": "Chain 16, then single crochet in the second chain from the hook and in each chain across.",
+          "fr": "Faites 16 mailles en l’air, puis une maille serrée dans la deuxième maille et dans chaque maille suivante."
+        },
+        {
+          "en": "Chain 1 and turn. Single crochet under both loops of every stitch.",
+          "fr": "Faites 1 maille en l’air et tournez. Crochetez une maille serrée sous les deux brins de chaque maille."
+        },
+        {
+          "en": "Keep the same stitch count for eight rows, pausing to count at the end of each one.",
+          "fr": "Gardez le même nombre de mailles pendant huit rangs, en comptant à la fin de chacun."
+        },
+        {
+          "en": "Fasten off and look at the edges. A wavy edge means the turning chain was skipped or added.",
+          "fr": "Arrêtez le fil et observez les bords. Un bord ondulé signifie que la maille de montée a été oubliée ou ajoutée."
+        }
+      ],
+      "minutes": 25,
+      "art": "rows",
+      "addedAt": "2026-01-14T00:00:00.000Z",
+      "popular": true,
+      "image": "assets/images/lessons/single-crochet.webp",
+      "youtubeId": null
+    },
+    {
+      "id": "turning-chains",
+      "level": "beginner",
+      "title": {
+        "en": "Turning Chains",
+        "fr": "Mailles de montée"
+      },
+      "summary": {
+        "en": "The little chain at the end of a row sets the height of the next one.",
+        "fr": "La petite chaînette en fin de rang donne la hauteur du suivant."
+      },
+      "outcomes": [
+        {
+          "en": "The right turning chain for each basic stitch",
+          "fr": "La bonne maille de montée pour chaque point de base"
+        },
+        {
+          "en": "Edges that stay the same width",
+          "fr": "Des bords qui gardent la même largeur"
+        },
+        {
+          "en": "A habit of counting the chain when the pattern says to",
+          "fr": "L’habitude de compter la chaînette quand le patron le demande"
+        }
+      ],
+      "steps": [
+        {
+          "en": "Work four rows of single crochet with a chain-1 turn that does not count as a stitch.",
+          "fr": "Crochetez quatre rangs de mailles serrées avec une maille en l’air qui ne compte pas comme une maille."
+        },
+        {
+          "en": "Switch to half double crochet and use a chain-2 turn, skipping the stitch under the chain.",
+          "fr": "Passez à la demi-bride avec 2 mailles en l’air, en sautant la maille sous la chaînette."
+        },
+        {
+          "en": "Compare the two swatches and notice which edge looks thicker.",
+          "fr": "Comparez les deux échantillons et repérez le bord le plus épais."
+        },
+        {
+          "en": "Write the turning chain next to the stitch name in your notebook so the choice becomes automatic.",
+          "fr": "Notez la maille de montée à côté du nom du point pour que le choix devienne automatique."
+        }
+      ],
+      "minutes": 15,
+      "art": "chart",
+      "addedAt": "2026-01-20T00:00:00.000Z",
+      "popular": false,
+      "image": "assets/images/lessons/turning-chains.webp",
+      "youtubeId": null
+    },
+    {
+      "id": "magic-ring",
+      "level": "beginner",
+      "title": {
+        "en": "The Magic Ring",
+        "fr": "L’anneau magique"
+      },
+      "summary": {
+        "en": "Start rounds that close tightly, with no hole left in the center.",
+        "fr": "Commencez des tours qui se ferment bien, sans trou au centre."
+      },
+      "outcomes": [
+        {
+          "en": "A ring you can tighten after the first round",
+          "fr": "Un anneau que vous pouvez resserrer après le premier tour"
+        },
+        {
+          "en": "Six single crochets worked into the ring",
+          "fr": "Six mailles serrées crochetées dans l’anneau"
+        },
+        {
+          "en": "A center that stays closed when you tug the tail",
+          "fr": "Un centre qui reste fermé quand vous tirez le fil de départ"
+        }
+      ],
+      "steps": [
+        {
+          "en": "Wrap the yarn around two fingers and lock the cross with your hook.",
+          "fr": "Enroulez le fil autour de deux doigts et bloquez la croix avec le crochet."
+        },
+        {
+          "en": "Chain 1, then work six single crochets into the ring.",
+          "fr": "Faites 1 maille en l’air, puis six mailles serrées dans l’anneau."
+        },
+        {
+          "en": "Pull the starting tail until the hole disappears, then join with a slip stitch.",
+          "fr": "Tirez le fil de départ jusqu’à fermer le trou, puis joignez par une maille coulée."
+        },
+        {
+          "en": "Make two more rings. The third one should close without a second thought.",
+          "fr": "Faites deux autres anneaux. Le troisième doit se fermer sans hésitation."
+        }
+      ],
+      "minutes": 20,
+      "art": "ring",
+      "addedAt": "2026-02-02T00:00:00.000Z",
+      "popular": true,
+      "image": "assets/images/lessons/magic-ring.webp",
+      "youtubeId": null
+    },
+    {
+      "id": "read-a-pattern",
+      "level": "beginner",
+      "title": {
+        "en": "Reading a Simple Pattern",
+        "fr": "Lire un patron simple"
+      },
+      "summary": {
+        "en": "Abbreviations are a shorthand, not a secret. Learn the ones every pattern shares.",
+        "fr": "Les abréviations sont un raccourci, pas un secret. Apprenez celles que tous les patrons partagent."
+      },
+      "outcomes": [
+        {
+          "en": "The meaning of ch, sc, inc, and dec",
+          "fr": "Le sens de ml, ms, aug et dim"
+        },
+        {
+          "en": "How to read a repeat inside brackets",
+          "fr": "Comment lire une répétition entre crochets"
+        },
+        {
+          "en": "A round counted with a stitch marker",
+          "fr": "Un tour compté avec un marqueur"
+        }
+      ],
+      "steps": [
+        {
+          "en": "Read this line aloud: ch 12, sc in 2nd ch from hook, sc across.",
+          "fr": "Lisez cette ligne à voix haute : 12 ml, ms dans la 2e ml, ms jusqu’au bout."
+        },
+        {
+          "en": "Translate a bracket repeat by writing the stitches out in a row.",
+          "fr": "Traduisez une répétition entre crochets en écrivant les mailles les unes après les autres."
+        },
+        {
+          "en": "Place a marker in the first stitch of a round and move it up each time you return.",
+          "fr": "Placez un marqueur dans la première maille d’un tour et déplacez-le à chaque retour."
+        },
+        {
+          "en": "Crochet the written row once, then check that your count matches the pattern.",
+          "fr": "Crochetez le rang une fois, puis vérifiez que votre compte correspond au patron."
+        }
+      ],
+      "minutes": 18,
+      "art": "chart",
+      "addedAt": "2026-02-11T00:00:00.000Z",
+      "popular": false,
+      "image": "assets/images/lessons/read-a-pattern.webp",
+      "youtubeId": null
+    },
+    {
+      "id": "double-crochet",
+      "level": "intermediate",
+      "title": {
+        "en": "Double Crochet",
+        "fr": "La bride"
+      },
+      "summary": {
+        "en": "A taller stitch with one yarn over, useful for fabric that drapes.",
+        "fr": "Une maille plus haute avec un jeté, utile pour un tissu souple."
+      },
+      "outcomes": [
+        {
+          "en": "A double crochet of even height",
+          "fr": "Une bride de hauteur régulière"
+        },
+        {
+          "en": "A chain-3 turn that counts as a stitch",
+          "fr": "Une montée de 3 mailles qui compte comme une maille"
+        },
+        {
+          "en": "Fabric with more drape than single crochet",
+          "fr": "Un tissu plus souple que la maille serrée"
+        }
+      ],
+      "steps": [
+        {
+          "en": "Yarn over, insert the hook, yarn over and pull up a loop, then yarn over and pull through two loops twice.",
+          "fr": "Faites un jeté, piquez, ramenez une boucle, puis un jeté et passez dans deux boucles, deux fois."
+        },
+        {
+          "en": "Chain 15 and work a row of double crochet, starting in the fourth chain from the hook.",
+          "fr": "Faites 15 mailles en l’air et un rang de brides, en commençant dans la quatrième maille."
+        },
+        {
+          "en": "Turn with a chain 3. Skip the first stitch and work into the next one so you do not add a stitch.",
+          "fr": "Tournez avec 3 mailles en l’air. Sautez la première maille pour ne pas en ajouter."
+        },
+        {
+          "en": "Work six rows and measure the height. Each row should look like the one before it.",
+          "fr": "Crochetez six rangs et mesurez la hauteur. Chaque rang doit ressembler au précédent."
+        }
+      ],
+      "minutes": 25,
+      "art": "rows",
+      "addedAt": "2026-02-18T00:00:00.000Z",
+      "popular": true,
+      "image": "assets/images/lessons/double-crochet.webp",
+      "youtubeId": null
+    },
+    {
+      "id": "shaping",
+      "level": "intermediate",
+      "title": {
+        "en": "Increases and Decreases",
+        "fr": "Augmentations et diminutions"
+      },
+      "summary": {
+        "en": "Shape flat pieces and rounds by adding or removing one stitch at a time.",
+        "fr": "Donnez une forme aux pièces et aux tours en ajoutant ou en retirant une maille à la fois."
+      },
+      "outcomes": [
+        {
+          "en": "An increase that does not leave a hole",
+          "fr": "Une augmentation qui ne laisse pas de trou"
+        },
+        {
+          "en": "A single-crochet decrease worked through the front loops",
+          "fr": "Une diminution en maille serrée piquée dans les brins avant"
+        },
+        {
+          "en": "A triangle that grows evenly",
+          "fr": "Un triangle qui grandit régulièrement"
+        }
+      ],
+      "steps": [
+        {
+          "en": "Increase by working two single crochets into the same stitch, at the start and end of a row.",
+          "fr": "Augmentez en faisant deux mailles serrées dans la même maille, au début et à la fin du rang."
+        },
+        {
+          "en": "Decrease by pulling up a loop in the next two stitches, then yarn over and pull through all three loops.",
+          "fr": "Diminuez en ramenant une boucle dans les deux mailles suivantes, puis un jeté et passez dans les trois boucles."
+        },
+        {
+          "en": "Crochet a small triangle, increasing at both ends of every row for six rows.",
+          "fr": "Crochetez un petit triangle en augmentant aux deux extrémités pendant six rangs."
+        },
+        {
+          "en": "Count the stitches. Each row should have two more than the row below.",
+          "fr": "Comptez les mailles. Chaque rang doit en avoir deux de plus que le rang du dessous."
+        }
+      ],
+      "minutes": 30,
+      "art": "chart",
+      "addedAt": "2026-02-26T00:00:00.000Z",
+      "popular": false,
+      "image": "assets/images/lessons/shaping.webp",
+      "youtubeId": null
+    },
+    {
+      "id": "in-the-round",
+      "level": "intermediate",
+      "title": {
+        "en": "Working in the Round",
+        "fr": "Crocheter en rond"
+      },
+      "summary": {
+        "en": "Spirals and joined rounds are the path into hats, bags, and toys.",
+        "fr": "Les spirales et les tours fermés mènent aux bonnets, aux sacs et aux jouets."
+      },
+      "outcomes": [
+        {
+          "en": "A flat circle that does not cup",
+          "fr": "Un cercle plat qui ne forme pas de cuvette"
+        },
+        {
+          "en": "A marker that tracks the start of the round",
+          "fr": "Un marqueur qui suit le début du tour"
+        },
+        {
+          "en": "The difference between a spiral and a joined round",
+          "fr": "La différence entre une spirale et un tour fermé"
+        }
+      ],
+      "steps": [
+        {
+          "en": "Start with a magic ring of six single crochets and mark the first stitch.",
+          "fr": "Commencez par un anneau magique de six mailles serrées et marquez la première."
+        },
+        {
+          "en": "Increase in every stitch for the next round, then in every second stitch.",
+          "fr": "Augmentez dans chaque maille au tour suivant, puis dans une maille sur deux."
+        },
+        {
+          "en": "Stop and lay the circle down. If it bowls, you need more increases.",
+          "fr": "Posez le cercle. S’il forme une cuvette, il faut davantage d’augmentations."
+        },
+        {
+          "en": "Join one round with a slip stitch and chain 1, then compare it with the spiral.",
+          "fr": "Fermez un tour par une maille coulée et 1 maille en l’air, puis comparez-le à la spirale."
+        }
+      ],
+      "minutes": 28,
+      "art": "ring",
+      "addedAt": "2026-03-04T00:00:00.000Z",
+      "popular": false,
+      "image": "assets/images/lessons/in-the-round.webp",
+      "youtubeId": null
+    },
+    {
+      "id": "color-changes",
+      "level": "intermediate",
+      "title": {
+        "en": "Clean Color Changes",
+        "fr": "Changer de couleur"
+      },
+      "summary": {
+        "en": "Swap colors on the last yarn over so the new stitch starts clean.",
+        "fr": "Changez de couleur au dernier jeté pour que la nouvelle maille commence nette."
+      },
+      "outcomes": [
+        {
+          "en": "A color change without a jog",
+          "fr": "Un changement de couleur sans décalage"
+        },
+        {
+          "en": "Ends long enough to weave in",
+          "fr": "Des fils assez longs pour être rentrés"
+        },
+        {
+          "en": "Two colors carried only when the pattern asks",
+          "fr": "Deux couleurs conservées seulement si le patron le demande"
+        }
+      ],
+      "steps": [
+        {
+          "en": "Work a row of single crochet. On the last stitch, stop with two loops on the hook.",
+          "fr": "Crochetez un rang de mailles serrées. À la dernière maille, arrêtez-vous avec deux boucles sur le crochet."
+        },
+        {
+          "en": "Yarn over with the new color and pull it through both loops.",
+          "fr": "Faites un jeté avec la nouvelle couleur et passez-la dans les deux boucles."
+        },
+        {
+          "en": "Leave a tail of about 12 cm and crochet the next row in the new color.",
+          "fr": "Laissez une queue d’environ 12 cm et crochetez le rang suivant avec la nouvelle couleur."
+        },
+        {
+          "en": "Weave the tails on the wrong side with a tapestry needle, following the path of the stitches.",
+          "fr": "Rentrez les fils sur l’envers avec une aiguille à laine, en suivant le chemin des mailles."
+        }
+      ],
+      "minutes": 22,
+      "art": "granny",
+      "addedAt": "2026-03-12T00:00:00.000Z",
+      "popular": false,
+      "image": "assets/images/lessons/color-changes.webp",
+      "youtubeId": null
+    },
+    {
+      "id": "granny-square",
+      "level": "intermediate",
+      "title": {
+        "en": "Classic Granny Square",
+        "fr": "Le granny carré"
+      },
+      "summary": {
+        "en": "Groups of three double crochets, separated by chain spaces, build the classic square.",
+        "fr": "Des groupes de trois brides, séparés par des arceaux, forment le carré classique."
+      },
+      "outcomes": [
+        {
+          "en": "A first round of clusters into a ring",
+          "fr": "Un premier tour de groupes de brides dans un anneau"
+        },
+        {
+          "en": "Corners that stay square",
+          "fr": "Des coins qui restent carrés"
+        },
+        {
+          "en": "A square you could join to another",
+          "fr": "Un carré que vous pourriez assembler à un autre"
+        }
+      ],
+      "steps": [
+        {
+          "en": "Make a magic ring, chain 3, and work two more double crochets into the ring.",
+          "fr": "Faites un anneau magique, 3 mailles en l’air, puis deux autres brides dans l’anneau."
+        },
+        {
+          "en": "Chain 2 for the corner, then repeat a cluster of three double crochets three more times.",
+          "fr": "Faites 2 mailles en l’air pour le coin, puis répétez un groupe de trois brides trois fois."
+        },
+        {
+          "en": "Join and, on the next round, work clusters into the spaces, with two clusters in each corner.",
+          "fr": "Joignez et, au tour suivant, crochetez les groupes dans les espaces, avec deux groupes dans chaque coin."
+        },
+        {
+          "en": "Block the square gently under a damp cloth so the corners open.",
+          "fr": "Bloquez doucement le carré sous un linge humide pour ouvrir les coins."
+        }
+      ],
+      "minutes": 35,
+      "art": "granny",
+      "addedAt": "2026-03-20T00:00:00.000Z",
+      "popular": true,
+      "image": "assets/images/lessons/granny-square.webp",
+      "youtubeId": null
+    },
+    {
+      "id": "amigurumi-shaping",
+      "level": "advanced",
+      "title": {
+        "en": "Amigurumi Shaping",
+        "fr": "Façonner un amigurumi"
+      },
+      "summary": {
+        "en": "Continuous rounds, invisible decreases, and firm stuffing give a toy its form.",
+        "fr": "Les tours continus, les diminutions invisibles et un rembourrage ferme donnent sa forme au jouet."
+      },
+      "outcomes": [
+        {
+          "en": "An invisible decrease",
+          "fr": "Une diminution invisible"
+        },
+        {
+          "en": "Stuffing added before the opening gets too small",
+          "fr": "Un rembourrage ajouté avant que l’ouverture soit trop petite"
+        },
+        {
+          "en": "A sphere that stays round",
+          "fr": "Une sphère qui reste ronde"
+        }
+      ],
+      "steps": [
+        {
+          "en": "Crochet a sphere in a spiral, increasing every round until you reach 36 stitches.",
+          "fr": "Crochetez une sphère en spirale, en augmentant à chaque tour jusqu’à 36 mailles."
+        },
+        {
+          "en": "Work several rounds even, then decrease by working through the front loops only.",
+          "fr": "Crochetez plusieurs tours sans augmentation, puis diminuez en ne piquant que dans les brins avant."
+        },
+        {
+          "en": "Stuff firmly as the opening narrows, adding small pieces rather than one large wad.",
+          "fr": "Rembourrez fermement quand l’ouverture se réduit, par petites quantités."
+        },
+        {
+          "en": "Close the last six stitches and weave the end through them, pulling until the hole vanishes.",
+          "fr": "Fermez les six dernières mailles et passez le fil dedans, puis serrez jusqu’à faire disparaître le trou."
+        }
+      ],
+      "minutes": 40,
+      "art": "fox",
+      "addedAt": "2026-04-06T00:00:00.000Z",
+      "popular": true,
+      "image": "assets/images/lessons/amigurumi-shaping.webp",
+      "youtubeId": null
+    },
+    {
+      "id": "textured-stitches",
+      "level": "advanced",
+      "title": {
+        "en": "Cables and Bobbles",
+        "fr": "Torsades et mailles popcorn"
+      },
+      "summary": {
+        "en": "Crossed stitches and bobbles add relief without changing the yarn.",
+        "fr": "Les mailles croisées et les popcorns ajoutent du relief sans changer de fil."
+      },
+      "outcomes": [
+        {
+          "en": "A four-stitch cable cross",
+          "fr": "Une torsade de quatre mailles"
+        },
+        {
+          "en": "A bobble that sits on the front of the fabric",
+          "fr": "Une maille popcorn qui reste sur l’endroit"
+        },
+        {
+          "en": "A swatch with a readable texture repeat",
+          "fr": "Un échantillon dont la répétition de texture se lit clairement"
+        }
+      ],
+      "steps": [
+        {
+          "en": "Set aside a cable needle or a spare hook. Skip two stitches, work the next two, then go back for the skipped pair.",
+          "fr": "Préparez une aiguille à torsade ou un crochet de rechange. Sautez deux mailles, crochetez les deux suivantes, puis revenez aux mailles sautées."
+        },
+        {
+          "en": "Make a bobble by working five double crochets into one stitch, then joining them at the top.",
+          "fr": "Faites un popcorn de cinq brides dans une seule maille, puis réunissez-les au sommet."
+        },
+        {
+          "en": "Place the cable every sixth row so the twist has room to show.",
+          "fr": "Placez la torsade tous les six rangs pour que le croisement ait de la place."
+        },
+        {
+          "en": "Block the swatch lightly. Texture should rise, not flatten completely.",
+          "fr": "Bloquez légèrement l’échantillon. Le relief doit rester visible."
+        }
+      ],
+      "minutes": 35,
+      "art": "rows",
+      "addedAt": "2026-04-16T00:00:00.000Z",
+      "popular": false,
+      "image": "assets/images/lessons/textured-stitches.webp",
+      "youtubeId": null
+    },
+    {
+      "id": "garment-fit",
+      "level": "advanced",
+      "title": {
+        "en": "Garment Ease and Fit",
+        "fr": "Aisance et tombé"
+      },
+      "summary": {
+        "en": "A garment fits because the stitch gauge and the ease were chosen on purpose.",
+        "fr": "Un vêtement tombe bien parce que l’échantillon et l’aisance ont été choisis exprès."
+      },
+      "outcomes": [
+        {
+          "en": "A measured gauge swatch",
+          "fr": "Un échantillon mesuré"
+        },
+        {
+          "en": "The difference between negative and positive ease",
+          "fr": "La différence entre aisance négative et positive"
+        },
+        {
+          "en": "A simple width calculated from your own gauge",
+          "fr": "Une largeur calculée à partir de votre propre échantillon"
+        }
+      ],
+      "steps": [
+        {
+          "en": "Crochet a swatch larger than 12 cm and wash it the way you will wash the garment.",
+          "fr": "Crochetez un échantillon de plus de 12 cm et lavez-le comme vous laverez le vêtement."
+        },
+        {
+          "en": "Count the stitches in 10 cm. Write that number down before you start the project.",
+          "fr": "Comptez les mailles sur 10 cm. Notez ce nombre avant de commencer le projet."
+        },
+        {
+          "en": "Decide the ease: zero for a close hat, a few centimetres extra for a scarf or sweater.",
+          "fr": "Choisissez l’aisance : nulle pour un bonnet ajusté, quelques centimètres de plus pour une écharpe ou un pull."
+        },
+        {
+          "en": "Multiply your stitch gauge by the target width and round to a repeat that the pattern can use.",
+          "fr": "Multipliez votre échantillon par la largeur visée et arrondissez à une répétition utilisable."
+        }
+      ],
+      "minutes": 30,
+      "art": "scarf",
+      "addedAt": "2026-05-08T00:00:00.000Z",
+      "popular": false,
+      "image": "assets/images/lessons/garment-fit.webp",
+      "youtubeId": null
+    },
+    {
+      "id": "invisible-finish",
+      "level": "advanced",
+      "title": {
+        "en": "Invisible Finishing",
+        "fr": "Finitions invisibles"
+      },
+      "summary": {
+        "en": "The last stitches and the woven ends decide whether a piece looks finished.",
+        "fr": "Les dernières mailles et les fils rentrés décident si une pièce a l’air terminée."
+      },
+      "outcomes": [
+        {
+          "en": "An invisible join on a round",
+          "fr": "Une jonction invisible en fin de tour"
+        },
+        {
+          "en": "Ends hidden along the back of the stitches",
+          "fr": "Des fils cachés à l’arrière des mailles"
+        },
+        {
+          "en": "A seam that does not ridge",
+          "fr": "Une couture qui ne forme pas de bourrelet"
+        }
+      ],
+      "steps": [
+        {
+          "en": "Cut the yarn, pull it through the last loop, and thread a tapestry needle.",
+          "fr": "Coupez le fil, passez-le dans la dernière boucle et enfilez une aiguille à laine."
+        },
+        {
+          "en": "For a round, skip the chain and sew under both loops of the first stitch, then back into the last stitch.",
+          "fr": "Pour un tour, sautez la chaînette, piquez sous les deux brins de la première maille, puis revenez dans la dernière."
+        },
+        {
+          "en": "Weave each end for at least 6 cm, changing direction once so it cannot work loose.",
+          "fr": "Rentrez chaque fil sur au moins 6 cm, en changeant de direction une fois pour qu’il ne sorte pas."
+        },
+        {
+          "en": "Join two swatches with a mattress seam and check the join from the right side.",
+          "fr": "Assemblez deux échantillons par une couture matelas et vérifiez la jointure sur l’endroit."
+        }
+      ],
+      "minutes": 24,
+      "art": "yarn",
+      "addedAt": "2026-06-21T00:00:00.000Z",
+      "popular": false,
+      "image": "assets/images/lessons/invisible-finish.webp",
+      "youtubeId": null
+    }
+  ],
+  "patterns": [
+    {
+      "id": "blush-market-tote",
+      "category": "bags",
+      "level": "beginner",
+      "title": {
+        "en": "Blush Market Tote",
+        "fr": "Cabas blush du marché"
+      },
+      "summary": {
+        "en": "A sturdy cotton tote with short handles, sized for a market morning.",
+        "fr": "Un cabas en coton solide, à anses courtes, pensé pour le marché du matin."
+      },
+      "materials": [
+        {
+          "en": "Worsted cotton, about 320 g, in a warm blush",
+          "fr": "Coton moyen, environ 320 g, dans un blush chaud"
+        },
+        {
+          "en": "5.0 mm hook",
+          "fr": "Crochet de 5,0 mm"
+        },
+        {
+          "en": "Stitch marker",
+          "fr": "Marqueur de maille"
+        },
+        {
+          "en": "Tapestry needle",
+          "fr": "Aiguille à laine"
+        }
+      ],
+      "steps": [
+        {
+          "en": "Chain 36 and single crochet in the second chain from the hook. Continue in turned rows until the panel measures 34 cm.",
+          "fr": "Faites 36 mailles en l’air et une maille serrée dans la deuxième. Continuez en rangs allers-retours jusqu’à 34 cm."
+        },
+        {
+          "en": "Fold the panel and join both sides with single crochet, leaving the top open.",
+          "fr": "Pliez le panneau et assemblez les deux côtés en mailles serrées, en laissant le haut ouvert."
+        },
+        {
+          "en": "Work three rounds of single crochet around the opening so the edge stays firm.",
+          "fr": "Crochetez trois tours de mailles serrées autour de l’ouverture pour garder un bord ferme."
+        },
+        {
+          "en": "Crochet two handles of chained cord and sew each end across four stitches so the tote hangs level.",
+          "fr": "Crochetez deux anses en cordon et cousez chaque extrémité sur quatre mailles pour que le cabas tombe droit."
+        }
+      ],
+      "minutes": 240,
+      "art": "tote",
+      "addedAt": "2026-03-22T00:00:00.000Z",
+      "featured": true,
+      "recommended": false,
+      "image": "assets/images/patterns/blush-market-tote.webp",
+      "youtubeId": null
+    },
+    {
+      "id": "cedar-fox",
+      "category": "amigurumi",
+      "level": "intermediate",
+      "title": {
+        "en": "Cedar the Fox",
+        "fr": "Renard Cèdre"
+      },
+      "summary": {
+        "en": "A palm-sized fox with a cream chest, cedar-colored ears, and a quiet expression.",
+        "fr": "Un renard de la taille d’une paume, au poitrail crème, aux oreilles couleur cèdre et au regard calme."
+      },
+      "materials": [
+        {
+          "en": "Sport cotton in cedar and cream, about 40 g total",
+          "fr": "Coton fin cèdre et crème, environ 40 g au total"
+        },
+        {
+          "en": "2.5 mm hook",
+          "fr": "Crochet de 2,5 mm"
+        },
+        {
+          "en": "Safety eyes, 6 mm, or embroidered eyes",
+          "fr": "Yeux de sécurité de 6 mm, ou yeux brodés"
+        },
+        {
+          "en": "Polyester filling and a tapestry needle",
+          "fr": "Ouate polyester et aiguille à laine"
+        }
+      ],
+      "steps": [
+        {
+          "en": "Crochet the head as a sphere, increasing to 36 stitches, then work eight rounds even.",
+          "fr": "Crochetez la tête en sphère jusqu’à 36 mailles, puis faites huit tours sans augmentation."
+        },
+        {
+          "en": "Add the ears in cedar, decrease them to a point, and sew them on with a slight forward tilt.",
+          "fr": "Crochetez les oreilles en cèdre, diminuez-les en pointe, et cousez-les légèrement penchées vers l’avant."
+        },
+        {
+          "en": "Work the body and a cream chest panel, then stuff both before the last decreases.",
+          "fr": "Crochetez le corps et un plastron crème, puis rembourrez avant les dernières diminutions."
+        },
+        {
+          "en": "Embroider a small nose and close every opening so no stuffing can escape.",
+          "fr": "Brodez un petit nez et fermez chaque ouverture pour que la ouate ne sorte pas."
+        }
+      ],
+      "minutes": 300,
+      "art": "fox",
+      "addedAt": "2026-04-12T00:00:00.000Z",
+      "featured": false,
+      "recommended": true,
+      "image": "assets/images/patterns/cedar-fox.webp",
+      "youtubeId": null
+    },
+    {
+      "id": "pocket-bear",
+      "category": "amigurumi",
+      "level": "beginner",
+      "title": {
+        "en": "Pocket Bear",
+        "fr": "Ourson de poche"
+      },
+      "summary": {
+        "en": "A simple bear that fits in a coat pocket, worked in one continuous spiral.",
+        "fr": "Un ourson simple qui tient dans une poche, crocheté en une seule spirale."
+      },
+      "materials": [
+        {
+          "en": "DK cotton, about 25 g",
+          "fr": "Coton léger, environ 25 g"
+        },
+        {
+          "en": "3.0 mm hook",
+          "fr": "Crochet de 3,0 mm"
+        },
+        {
+          "en": "A little polyester filling",
+          "fr": "Un peu de ouate polyester"
+        },
+        {
+          "en": "Embroidery thread for the face",
+          "fr": "Fil à broder pour le visage"
+        }
+      ],
+      "steps": [
+        {
+          "en": "Start with a magic ring of six single crochets and increase to a small sphere.",
+          "fr": "Commencez par un anneau magique de six mailles serrées et augmentez jusqu’à une petite sphère."
+        },
+        {
+          "en": "Crochet two round ears and sew them low on the head.",
+          "fr": "Crochetez deux oreilles rondes et cousez-les bas sur la tête."
+        },
+        {
+          "en": "Stuff the head and body before the opening is smaller than a fingertip.",
+          "fr": "Rembourrez la tête et le corps avant que l’ouverture soit plus petite qu’un doigt."
+        },
+        {
+          "en": "Embroider two eyes and a short nose, then weave in the end.",
+          "fr": "Brodez deux yeux et un nez court, puis rentrez le fil."
+        }
+      ],
+      "minutes": 150,
+      "art": "bear",
+      "addedAt": "2026-03-02T00:00:00.000Z",
+      "featured": false,
+      "recommended": false,
+      "image": "assets/images/patterns/pocket-bear.webp",
+      "youtubeId": null
+    },
+    {
+      "id": "sleepy-whale",
+      "category": "amigurumi",
+      "level": "intermediate",
+      "title": {
+        "en": "Sleepy Whale",
+        "fr": "Baleine endormie"
+      },
+      "summary": {
+        "en": "A soft whale with a wide tail and closed eyes, made for a nursery shelf.",
+        "fr": "Une baleine douce, à large queue et aux yeux fermés, faite pour une étagère de chambre."
+      },
+      "materials": [
+        {
+          "en": "Worsted cotton, about 60 g",
+          "fr": "Coton moyen, environ 60 g"
+        },
+        {
+          "en": "3.5 mm hook",
+          "fr": "Crochet de 3,5 mm"
+        },
+        {
+          "en": "Polyester filling",
+          "fr": "Ouate polyester"
+        },
+        {
+          "en": "Tapestry needle",
+          "fr": "Aiguille à laine"
+        }
+      ],
+      "steps": [
+        {
+          "en": "Crochet an oval body by increasing at both ends of the early rounds.",
+          "fr": "Crochetez un corps ovale en augmentant aux deux extrémités des premiers tours."
+        },
+        {
+          "en": "Work the tail as two flat fins and sew them together along the center.",
+          "fr": "Crochetez la queue en deux nageoires plates et assemblez-les au centre."
+        },
+        {
+          "en": "Stuff the body lightly so the whale can rest flat.",
+          "fr": "Rembourrez le corps légèrement pour que la baleine puisse reposer à plat."
+        },
+        {
+          "en": "Embroider closed eyes with two short curved stitches.",
+          "fr": "Brodez des yeux fermés avec deux petits points courbes."
+        }
+      ],
+      "minutes": 210,
+      "art": "whale",
+      "addedAt": "2026-07-06T00:00:00.000Z",
+      "featured": false,
+      "recommended": false,
+      "image": "assets/images/patterns/sleepy-whale.webp",
+      "youtubeId": null
+    },
+    {
+      "id": "drawstring-pouch",
+      "category": "bags",
+      "level": "beginner",
+      "title": {
+        "en": "Drawstring Pouch",
+        "fr": "Pochette à coulisse"
+      },
+      "summary": {
+        "en": "A small round pouch for stitch markers, hooks, or a gift.",
+        "fr": "Une petite pochette ronde pour les marqueurs, les crochets ou un cadeau."
+      },
+      "materials": [
+        {
+          "en": "DK cotton, about 40 g",
+          "fr": "Coton léger, environ 40 g"
+        },
+        {
+          "en": "3.5 mm hook",
+          "fr": "Crochet de 3,5 mm"
+        },
+        {
+          "en": "A length of cotton cord or a crocheted tie",
+          "fr": "Un cordon de coton ou un lien crocheté"
+        },
+        {
+          "en": "Tapestry needle",
+          "fr": "Aiguille à laine"
+        }
+      ],
+      "steps": [
+        {
+          "en": "Crochet a flat circle until it measures about 10 cm across.",
+          "fr": "Crochetez un cercle plat d’environ 10 cm de diamètre."
+        },
+        {
+          "en": "Stop increasing and work even rounds until the pouch is 9 cm tall.",
+          "fr": "Arrêtez les augmentations et crochetez des tours droits jusqu’à 9 cm de haut."
+        },
+        {
+          "en": "Make an eyelet round by chaining 2 and skipping a stitch, all the way around.",
+          "fr": "Faites un tour d’œillets : 2 mailles en l’air, sautez une maille, tout autour."
+        },
+        {
+          "en": "Thread the cord through the eyelets and knot the ends.",
+          "fr": "Passez le cordon dans les œillets et nouez les extrémités."
+        }
+      ],
+      "minutes": 90,
+      "art": "pouch",
+      "addedAt": "2026-01-25T00:00:00.000Z",
+      "featured": false,
+      "recommended": false,
+      "image": "assets/images/patterns/drawstring-pouch.webp",
+      "youtubeId": null
+    },
+    {
+      "id": "river-scarf",
+      "category": "clothing",
+      "level": "beginner",
+      "title": {
+        "en": "River Scarf",
+        "fr": "Écharpe Rivière"
+      },
+      "summary": {
+        "en": "A long scarf in half double crochet, with a quiet ripple along one edge.",
+        "fr": "Une longue écharpe en demi-brides, avec une ondulation discrète sur un bord."
+      },
+      "materials": [
+        {
+          "en": "Worsted wool or wool blend, about 200 g",
+          "fr": "Laine ou mélange moyen, environ 200 g"
+        },
+        {
+          "en": "5.5 mm hook",
+          "fr": "Crochet de 5,5 mm"
+        },
+        {
+          "en": "Tapestry needle",
+          "fr": "Aiguille à laine"
+        }
+      ],
+      "steps": [
+        {
+          "en": "Chain 28. Half double crochet in the third chain from the hook and across.",
+          "fr": "Faites 28 mailles en l’air. Une demi-bride dans la troisième maille, puis jusqu’au bout."
+        },
+        {
+          "en": "Turn with a chain 2 and repeat until the scarf measures about 150 cm.",
+          "fr": "Tournez avec 2 mailles en l’air et répétez jusqu’à environ 150 cm."
+        },
+        {
+          "en": "Add one row of slip stitches along a long edge for a firmer finish.",
+          "fr": "Ajoutez un rang de mailles coulées sur un grand bord pour une finition plus nette."
+        },
+        {
+          "en": "Weave in the ends and block the scarf so the width stays even.",
+          "fr": "Rentrez les fils et bloquez l’écharpe pour garder une largeur régulière."
+        }
+      ],
+      "minutes": 180,
+      "art": "scarf",
+      "addedAt": "2026-02-01T00:00:00.000Z",
+      "featured": false,
+      "recommended": false,
+      "image": "assets/images/patterns/river-scarf.webp",
+      "youtubeId": null
+    },
+    {
+      "id": "weekend-beanie",
+      "category": "clothing",
+      "level": "intermediate",
+      "title": {
+        "en": "Weekend Beanie",
+        "fr": "Bonnet du week-end"
+      },
+      "summary": {
+        "en": "A ribbed brim and a smooth crown, sized from your own gauge.",
+        "fr": "Un bord côtelé et une calotte lisse, dimensionnés selon votre échantillon."
+      },
+      "materials": [
+        {
+          "en": "Worsted wool, about 80 g",
+          "fr": "Laine moyenne, environ 80 g"
+        },
+        {
+          "en": "5.0 mm hook",
+          "fr": "Crochet de 5,0 mm"
+        },
+        {
+          "en": "Stitch marker",
+          "fr": "Marqueur de maille"
+        },
+        {
+          "en": "Tapestry needle",
+          "fr": "Aiguille à laine"
+        }
+      ],
+      "steps": [
+        {
+          "en": "Chain enough stitches for the brim depth, then work half double crochet in the back loop until the band fits your head.",
+          "fr": "Faites assez de mailles pour la hauteur du bord, puis des demi-brides en brin arrière jusqu’à ce que la bande fasse le tour de la tête."
+        },
+        {
+          "en": "Join the band and pick up stitches along one edge for the crown.",
+          "fr": "Joignez la bande et relevez des mailles le long d’un bord pour la calotte."
+        },
+        {
+          "en": "Work even rounds, then decrease in six places every round until six stitches remain.",
+          "fr": "Crochetez des tours droits, puis diminuez à six endroits à chaque tour jusqu’à six mailles."
+        },
+        {
+          "en": "Close the crown and weave in the end on the inside.",
+          "fr": "Fermez la calotte et rentrez le fil à l’intérieur."
+        }
+      ],
+      "minutes": 120,
+      "art": "beanie",
+      "addedAt": "2026-05-24T00:00:00.000Z",
+      "featured": false,
+      "recommended": true,
+      "image": "assets/images/patterns/weekend-beanie.webp",
+      "youtubeId": null
+    },
+    {
+      "id": "meadow-daisy",
+      "category": "flowers",
+      "level": "beginner",
+      "title": {
+        "en": "Meadow Daisy",
+        "fr": "Marguerite des prés"
+      },
+      "summary": {
+        "en": "A flat daisy with eight petals, quick enough to make a bunch in an afternoon.",
+        "fr": "Une marguerite plate à huit pétales, assez rapide pour en faire un bouquet dans l’après-midi."
+      },
+      "materials": [
+        {
+          "en": "Sport cotton in white and golden yellow, about 10 g",
+          "fr": "Coton fin blanc et jaune doré, environ 10 g"
+        },
+        {
+          "en": "3.0 mm hook",
+          "fr": "Crochet de 3,0 mm"
+        },
+        {
+          "en": "Tapestry needle",
+          "fr": "Aiguille à laine"
+        }
+      ],
+      "steps": [
+        {
+          "en": "With yellow, make a magic ring and work twelve double crochets into it.",
+          "fr": "En jaune, faites un anneau magique et douze brides dedans."
+        },
+        {
+          "en": "Join white. In each pair of stitches, work a petal of chain 3, double crochet, chain 3, and slip stitch.",
+          "fr": "Joignez le blanc. Dans chaque paire de mailles, faites un pétale : 3 ml, une bride, 3 ml et une maille coulée."
+        },
+        {
+          "en": "Make eight petals and join to the first slip stitch.",
+          "fr": "Faites huit pétales et joignez à la première maille coulée."
+        },
+        {
+          "en": "Weave in the ends and press the flower under a book if a petal curls.",
+          "fr": "Rentrez les fils et pressez la fleur sous un livre si un pétale gondole."
+        }
+      ],
+      "minutes": 45,
+      "art": "daisy",
+      "addedAt": "2026-04-28T00:00:00.000Z",
+      "featured": false,
+      "recommended": true,
+      "image": "assets/images/patterns/meadow-daisy.webp",
+      "youtubeId": null
+    },
+    {
+      "id": "linen-rose",
+      "category": "flowers",
+      "level": "intermediate",
+      "title": {
+        "en": "Linen Rose",
+        "fr": "Rose de lin"
+      },
+      "summary": {
+        "en": "A layered rose worked in a spiral of petals, in a linen-blend yarn.",
+        "fr": "Une rose en plusieurs rangs de pétales, en spirale, avec un fil mêlé de lin."
+      },
+      "materials": [
+        {
+          "en": "Linen-blend sport yarn, about 15 g",
+          "fr": "Fil fin mêlé de lin, environ 15 g"
+        },
+        {
+          "en": "3.0 mm hook",
+          "fr": "Crochet de 3,0 mm"
+        },
+        {
+          "en": "Tapestry needle",
+          "fr": "Aiguille à laine"
+        }
+      ],
+      "steps": [
+        {
+          "en": "Chain 52. Work a row of petals by repeating skip 2, five double crochets in the next chain, skip 2, slip stitch.",
+          "fr": "Faites 52 mailles en l’air. Un rang de pétales : sautez 2, cinq brides dans la maille suivante, sautez 2, une maille coulée."
+        },
+        {
+          "en": "Roll the strip from the center, stitching through the base as you go.",
+          "fr": "Enroulez la bande depuis le centre, en cousant la base au fur et à mesure."
+        },
+        {
+          "en": "Add a second, shorter strip if you want a fuller rose.",
+          "fr": "Ajoutez une seconde bande plus courte si vous voulez une rose plus pleine."
+        },
+        {
+          "en": "Sew a small leaf of chain and single crochet beside the base.",
+          "fr": "Cousez une petite feuille en mailles en l’air et mailles serrées à côté de la base."
+        }
+      ],
+      "minutes": 75,
+      "art": "rose",
+      "addedAt": "2026-08-04T00:00:00.000Z",
+      "featured": false,
+      "recommended": false,
+      "image": "assets/images/patterns/linen-rose.webp",
+      "youtubeId": null
+    },
+    {
+      "id": "heirloom-blanket",
+      "category": "homeDecor",
+      "level": "intermediate",
+      "title": {
+        "en": "Heirloom Granny Blanket",
+        "fr": "Plaid granny de famille"
+      },
+      "summary": {
+        "en": "Joined granny squares in three warm shades, finished with a simple border.",
+        "fr": "Des granny carrés assemblés dans trois teintes chaudes, avec une bordure simple."
+      },
+      "materials": [
+        {
+          "en": "Worsted acrylic or wool, about 900 g in three related colors",
+          "fr": "Fil moyen acrylique ou laine, environ 900 g dans trois couleurs proches"
+        },
+        {
+          "en": "5.0 mm hook",
+          "fr": "Crochet de 5,0 mm"
+        },
+        {
+          "en": "Stitch markers",
+          "fr": "Marqueurs de maille"
+        },
+        {
+          "en": "Tapestry needle",
+          "fr": "Aiguille à laine"
+        }
+      ],
+      "steps": [
+        {
+          "en": "Crochet 48 granny squares of four rounds, keeping the same final color on every square.",
+          "fr": "Crochetez 48 granny carrés de quatre tours, avec la même couleur finale sur chaque carré."
+        },
+        {
+          "en": "Block the squares, then join them with slip stitches through the back loops.",
+          "fr": "Bloquez les carrés, puis assemblez-les par des mailles coulées dans les brins arrière."
+        },
+        {
+          "en": "Work two rounds of double crochet around the blanket, placing extra stitches in each corner.",
+          "fr": "Crochetez deux tours de brides autour du plaid, avec des mailles en plus dans chaque coin."
+        },
+        {
+          "en": "Finish with a round of single crochet and weave in every end before the first wash.",
+          "fr": "Terminez par un tour de mailles serrées et rentrez chaque fil avant le premier lavage."
+        }
+      ],
+      "minutes": 1200,
+      "art": "blanket",
+      "addedAt": "2026-04-01T00:00:00.000Z",
+      "featured": false,
+      "recommended": true,
+      "image": "assets/images/patterns/heirloom-blanket.webp",
+      "youtubeId": null
+    },
+    {
+      "id": "plant-hanger",
+      "category": "homeDecor",
+      "level": "beginner",
+      "title": {
+        "en": "Cord Plant Hanger",
+        "fr": "Suspension pour plante"
+      },
+      "summary": {
+        "en": "Four cotton cords gathered under a small pot, hung from a wooden ring.",
+        "fr": "Quatre cordons de coton réunis sous un petit pot, suspendus à un anneau de bois."
+      },
+      "materials": [
+        {
+          "en": "Cotton cord yarn, about 50 g",
+          "fr": "Fil coton pour cordon, environ 50 g"
+        },
+        {
+          "en": "4.0 mm hook",
+          "fr": "Crochet de 4,0 mm"
+        },
+        {
+          "en": "A wooden ring, about 5 cm",
+          "fr": "Un anneau de bois d’environ 5 cm"
+        },
+        {
+          "en": "Tapestry needle",
+          "fr": "Aiguille à laine"
+        }
+      ],
+      "steps": [
+        {
+          "en": "Chain four cords of about 80 cm, keeping the tension firm.",
+          "fr": "Faites quatre cordons d’environ 80 cm, avec une tension ferme."
+        },
+        {
+          "en": "Fold the cords in half over the ring and tie them in pairs about 15 cm down.",
+          "fr": "Pliez les cordons en deux sur l’anneau et nouez-les par paires à environ 15 cm."
+        },
+        {
+          "en": "Cross the pairs and tie again so a small net forms under the pot.",
+          "fr": "Croisez les paires et nouez de nouveau pour former un petit filet sous le pot."
+        },
+        {
+          "en": "Gather the tails in a final knot and trim them even.",
+          "fr": "Réunissez les extrémités dans un dernier nœud et égalisez-les."
+        }
+      ],
+      "minutes": 80,
+      "art": "hanger",
+      "addedAt": "2026-07-22T00:00:00.000Z",
+      "featured": false,
+      "recommended": false,
+      "image": "assets/images/patterns/plant-hanger.webp",
+      "youtubeId": null
+    },
+    {
+      "id": "linen-coasters",
+      "category": "homeDecor",
+      "level": "beginner",
+      "title": {
+        "en": "Linen Coaster Set",
+        "fr": "Dessous de verre en lin"
+      },
+      "summary": {
+        "en": "A set of four round coasters in a dense single crochet, with a linen look.",
+        "fr": "Un ensemble de quatre dessous de verre ronds, en maille serrée dense, d’aspect lin."
+      },
+      "materials": [
+        {
+          "en": "Linen-blend DK yarn, about 30 g",
+          "fr": "Fil léger mêlé de lin, environ 30 g"
+        },
+        {
+          "en": "3.5 mm hook",
+          "fr": "Crochet de 3,5 mm"
+        },
+        {
+          "en": "Tapestry needle",
+          "fr": "Aiguille à laine"
+        }
+      ],
+      "steps": [
+        {
+          "en": "Start with a magic ring of eight single crochets.",
+          "fr": "Commencez par un anneau magique de huit mailles serrées."
+        },
+        {
+          "en": "Increase evenly for four more rounds until the coaster measures about 10 cm.",
+          "fr": "Augmentez régulièrement pendant quatre tours jusqu’à environ 10 cm."
+        },
+        {
+          "en": "Work one round of slip stitch around the edge for a flat rim.",
+          "fr": "Faites un tour de mailles coulées sur le bord pour un ourlet plat."
+        },
+        {
+          "en": "Make three more coasters and weave in the ends.",
+          "fr": "Faites trois autres dessous de verre et rentrez les fils."
+        }
+      ],
+      "minutes": 60,
+      "art": "coaster",
+      "addedAt": "2026-02-16T00:00:00.000Z",
+      "featured": false,
+      "recommended": false,
+      "image": "assets/images/patterns/linen-coasters.webp",
+      "youtubeId": null
+    }
+  ]
+}
