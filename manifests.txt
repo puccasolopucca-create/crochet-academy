@@ -1,0 +1,3 @@
+app/build/intermediates/packaged_manifests/release/processReleaseManifestForPackage/AndroidManifest.xml
+app/build/intermediates/merged_manifests/release/processReleaseManifest/AndroidManifest.xml
+app/build/intermediates/merged_manifest/release/processReleaseMainManifest/AndroidManifest.xml
