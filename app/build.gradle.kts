@@ -77,6 +77,7 @@ android {
             buildConfigField("String", "ADMOB_DEBUG_GEOGRAPHY", "\"EEA\"")
             buildConfigField("String", "ADMOB_DEBUG_TEST_DEVICES", "\"${admobValue("debugTestDevices")}\"")
             // Debug builds always use Google's sample ids, never the production ones.
+            buildConfigField("String", "ADMOB_APP_ID", "\"\"")
             buildConfigField("String", "ADMOB_BANNER_HOME", "\"\"")
             buildConfigField("String", "ADMOB_BANNER_LEARN", "\"\"")
             buildConfigField("String", "ADMOB_BANNER_PATTERNS", "\"\"")
